@@ -1,0 +1,81 @@
+.expense-tracker {
+  max-width: 800px;
+  min-height: 500px;
+  margin: 40px auto;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(160deg, #ce83b9, #077781);
+  color: #fff;
+  text-align: left;
+  border-radius: 8px;
+}
+
+.expense-tracker input {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #e8fbe4;
+  font-size: 1rem;
+  color: #222;
+}
+
+.et-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.et-income {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.et-income input {
+  width: 120px;
+}
+
+.et-form {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 40px 0 24px;
+}
+
+.et-form .et-montant {
+  width: 80px;
+}
+
+.et-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #e486e9;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.et-liste {
+  list-style: none;
+  width: 400px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.et-liste li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.et-footer {
+  margin-top: auto;
+  font-size: 1.3rem;
+}
+
+.et-footer div {
+  display: flex;
+  justify-content: space-between;
+}
